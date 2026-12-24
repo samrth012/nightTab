@@ -25,6 +25,16 @@ Needs macOS 12 or later.
 
 The app is not notarized by Apple, so macOS may block it the first time. If it does, go to System Settings → Privacy & Security and choose Open Anyway.
 
+### Updating in Safari
+
+1. Export a backup: Settings → Data.
+2. Quit Safari with Cmd+Q. Closing the window is not enough.
+3. Open the new `.dmg`, drag nightTab into Applications and choose Replace.
+4. Eject every nightTab disk image in Finder. Safari can keep using an old version from one that is still open.
+5. Open nightTab once, then open Safari.
+
+To check the version, open Settings and choose nightTab at the bottom of the menu.
+
 ## Chrome, Edge, Brave
 
 1. Unzip the download into a folder you will keep.
